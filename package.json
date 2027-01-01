@@ -1,0 +1,94 @@
+{
+  "name": "@ottili/foundation-framework",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation v2 — foundation-framework (D0 package skeleton)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "import": "./dist/runtime.js"
+    },
+    "./shell": {
+      "types": "./dist/shell.d.ts",
+      "import": "./dist/shell.js"
+    },
+    "./security": {
+      "types": "./dist/security.d.ts",
+      "import": "./dist/security.js"
+    },
+    "./platform/web": {
+      "types": "./dist/platform/web.d.ts",
+      "import": "./dist/platform/web.js"
+    },
+    "./platform/pwa": {
+      "types": "./dist/platform/pwa.d.ts",
+      "import": "./dist/platform/pwa.js"
+    },
+    "./platform/desktop": {
+      "types": "./dist/platform/desktop.d.ts",
+      "import": "./dist/platform/desktop.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "B",
+      "N",
+      "S",
+      "T"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "N",
+      "S"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "D0"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@ottili/foundation-contracts": "3.0.0-alpha.1",
+    "@ottili/foundation-core": "3.0.0-alpha.1",
+    "@ottili/foundation-client": "3.0.0-alpha.1",
+    "@ottili/foundation-auth": "3.0.0-alpha.1",
+    "@ottili/foundation-react": "3.0.0-alpha.1",
+    "@ottili/foundation-ui": "3.0.0-alpha.1"
+  },
+  "peerDependencies": {
+    "react": "^18.3.0 || ^19.0.0",
+    "@ottili/foundation-capabilities": "3.0.0-alpha.1",
+    "@ottili/foundation-extensions": "3.0.0-alpha.1"
+  },
+  "peerDependenciesMeta": {
+    "@ottili/foundation-capabilities": {
+      "optional": true
+    },
+    "@ottili/foundation-extensions": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "react": "catalog:",
+    "@types/react": "19.3.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-framework.git"
+  }
+}
